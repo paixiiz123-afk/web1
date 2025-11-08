@@ -1,0 +1,290 @@
+﻿/* Kiểu cơ bản */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+section, nav {
+    margin-bottom: 40px;
+    padding: 20px 0;
+}
+
+/* 1. PHẦN HEADER VÀ GIỎ HÀNG (Trang 15 & 22) */
+header {
+    background-color: #f5f5f5;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+/* Nav Menu */
+nav ul {
+    list-style-type: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+    nav ul li {
+        margin-left: 20px;
+    }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+            nav ul li a:hover {
+                color: #555;
+            }
+
+/* Giỏ hàng (Trang 22) */
+.cart {
+    position: relative;
+    margin-left: 20px;
+}
+
+    .cart a {
+        text-decoration: none;
+        color: #333;
+    }
+
+.fa-shopping-cart {
+    font-size: 24px;
+}
+
+.cart-count {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: red;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+
+
+/* 2. PHẦN BANNER (Trang 16) */
+.banner {
+    /* Sử dụng màu nền thay cho ảnh để đảm bảo hiển thị không lỗi */
+    background-color: #007bff;
+    /* background-image: url('banner.jpg'); */
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-content {
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+}
+
+    .banner-content h2 {
+        font-size: 36px;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+
+    .banner-content p {
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    /* Giữ theo hướng dẫn: background-color: #f5f5f5, color: #fff */
+    background-color: #f5f5f5;
+    color: #007bff; /* Thay đổi màu chữ để dễ đọc trên nền sáng */
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+    .btn:hover {
+        background-color: #e0e0e0;
+    }
+
+
+/* 3. PHẦN DANH MỤC SẢN PHẨM (Trang 18) */
+.main-menu {
+    border-bottom: 1px solid #eee;
+}
+
+    .main-menu ul {
+        list-style-type: none;
+        display: flex;
+        justify-content: center;
+        padding: 0;
+        margin: 0;
+    }
+
+        .main-menu ul li {
+            margin: 0 15px;
+        }
+
+            .main-menu ul li a {
+                text-decoration: none;
+                color: #007bff;
+                font-weight: bold;
+                padding: 10px 0;
+                display: block;
+            }
+
+                .main-menu ul li a:hover {
+                    text-decoration: underline;
+                }
+
+
+/* 4. PHẦN SẢN PHẨM NỔI BẬT (Trang 19) */
+.featured-products {
+    text-align: center;
+}
+
+    .featured-products h2 {
+        font-size: 28px;
+        margin-bottom: 30px;
+        border-bottom: 2px solid #007bff;
+        display: inline-block;
+        padding-bottom: 5px;
+    }
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.product-item {
+    width: 250px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+    .product-item img {
+        width: 100%;
+        height: auto;
+        max-height: 200px;
+        object-fit: cover;
+        margin-bottom: 10px;
+    }
+
+    .product-item h3 {
+        font-size: 18px;
+        margin: 10px 0;
+    }
+
+    .product-item .price {
+        font-weight: bold;
+        color: red;
+        font-size: 1.2em;
+    }
+
+
+/* 6. PHẦN TÌM KIẾM SẢN PHẨM (Trang 21) */
+.search-section {
+    text-align: center;
+    padding: 40px 0;
+    background-color: #f9f9f9;
+}
+
+    .search-section h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#search-input {
+    width: 400px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    font-size: 16px;
+}
+
+#search-button {
+    padding: 12px 25px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+    #search-button:hover {
+        background-color: #555;
+    }
+
+
+/* 5. PHẦN DANH SÁCH SẢN PHẨM (Trang 20) */
+.product-list {
+    text-align: center;
+}
+
+    .product-list h2 {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+.list-container {
+    list-style-type: none;
+    display: grid;
+    /* Tạo lưới 4 cột */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+.product-list .product-item {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+    .product-list .product-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    }
+
+/* Footer (Bổ sung) */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+}
